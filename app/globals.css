@@ -12,6 +12,29 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@keyframes bounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 1.4s infinite;
+}
+
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
